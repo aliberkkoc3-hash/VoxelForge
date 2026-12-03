@@ -815,6 +815,73 @@
         "title": "💀 PRISArchive Songs — Normal Şarkılar, Anormal Miktarda Nota!",
         "body": "<h4>🚫 BURAYI OKUMAMAN GEREKİYORDU.</h4>\n<p>Madem buradasın, arşive hoş geldin. 💀</p>\n<p><strong>PRISArchive Songs</strong>, Prism Crew tarafından hazırlanan normal şarkıları ve Spam Chart içeriklerini aynı mod paketinde buluşturan bir Friday Night Funkin' arşividir. Nota yağmuruna hazır ol!</p>\n<h4>🎵 Arşivde Neler Var?</h4>\n<p>Arşivde iki farklı chart zorluğu bulunuyor:</p>\n<ul>\n<li><strong>🤖 AUTO:</strong> AutoCharter tarafından hazırlanmış normal chartlar.</li>\n<li><strong>💀 SPAM:</strong> Bol miktarda nota ve yoğun oynanış içeren özel chartlar.</li>\n</ul>\n<h4>🎼 Şarkı Listesi</h4>\n<h4>🤖 AUTO</h4>\n<ul>\n<li>Finale</li>\n<li>Megalo Strike Back</li>\n<li>Megalovania</li>\n</ul>\n<h4>💀 SPAM</h4>\n<ul>\n<li>Despacito</li>\n</ul>\n<h4>⚙️ EventsPlus — Birleşik Paket</h4>\n<p><strong>EventsPlus</strong>, PRISArchive Songs ile birlikte sunulan ve Prism Crew modlu chartları için tasarlanmış özel eventleri içeren bir Dependency paketidir.</p>\n<p>EventsPlus, arşivle birlikte kullanılmak üzere hazırlanmıştır. Bazı özel eventlerin düzgün çalışabilmesi için gereklidir.</p>\n<h4>📦 Kurulum</h4>\n<ul>\n<li>PRISArchive Songs paketini FNF mod klasörüne yerleştir.</li>\n<li>EventsPlus dosyalarını da mod klasörüne kur.</li>\n<li>Her iki paketin de doğru yerleştirildiğinden emin ol.</li>\n<li>Oyunu başlat ve arşivin keyfini çıkar!</li>\n</ul>\n<h4>⚠️ Önemli Notlar</h4>\n<ul>\n<li>EventsPlus, arşivin gerekli bağımlılığıdır.</li>\n<li>EventsPlus olmadan bazı özel chart eventleri çalışmayabilir.</li>\n<li>Spam chartlar yoğun nota içerikleriyle tasarlanmıştır.</li>\n</ul>\n<h4>💎 Prism Crew</h4>\n<p>PRISArchive Songs, <strong>Prism Crew</strong> tarafından hazırlanan bağımsız bir Friday Night Funkin' mod paketidir.</p>\n<p><em>Normal şarkılar, anormal miktarda nota.</em></p>\n<p><strong>Made with Prism Crew. 💎</strong></p>\n<p><strong>© 2026 Prism Crew Studio</strong></p>"
       }
+    },
+        {
+      "id": "come-along-with-me-bfali",
+      "name": "Come Along With Me (BFAli)",
+      "icon": "fa-solid fa-bug",
+      "status": "released",
+      "version": "v2.0.0",
+      "tagline": "Özel Glitch Notaları, ekran yırtılma efektleri ve düşük sistem dostu optimize shader'larla yenilenmiş V-Slice 0.8.6 remake'i.",
+      "meta": [
+        {
+          "icon": "fa-solid fa-code",
+          "text": "HScript / GLSL"
+        },
+        {
+          "icon": "fa-solid fa-desktop",
+          "text": "PC Destekli"
+        },
+        {
+          "icon": "fa-solid fa-mobile-screen",
+          "text": "Mobil (Tavsiye Edilmez)"
+        },
+        {
+          "icon": "fa-solid fa-gamepad",
+          "text": "V-Slice 0.8.6"
+        },
+        {
+          "icon": "fa-solid fa-wand-magic-sparkles",
+          "text": "Glitch Note"
+        },
+        {
+          "icon": "fa-solid fa-gauge-high",
+          "text": "Optimize Shader"
+        }
+      ],
+      "events": [
+        "ComeAlong.hxc",
+        "GlitchNote.hxc",
+        "ShaderModule.hxc",
+        "aberrationCam.frag",
+        "distort.frag",
+        "Pibbified.frag"
+      ],
+      "tags": ["FNF V-Slice 0.8.6", "Glitch Mechanics", "PC & Mobile"],
+      "buttons": [
+        {
+          "label": "MediaFire",
+          "icon": "fa-solid fa-cloud-arrow-down",
+          "url": "https://www.mediafire.com/file/pvndbbwzd9uza2e/Come%2528BFAli%2529.zip/file",
+          "variant": "mediafire"
+        },
+        {
+          "label": "GitHub",
+          "icon": "fa-brands fa-github",
+          "url": "https://github.com/aliberkkoc3-hash/ComeAlongWithMe-BFAli-/releases/tag/2.0.0",
+          "variant": "github"
+        },
+        {
+          "label": "Kaynak Kod",
+          "icon": "fa-solid fa-code-branch",
+          "url": "https://github.com/aliberkkoc3-hash/ComeAlongWithMe-BFAli-",
+          "variant": "ghost"
+        }
+      ],
+      "details": {
+        "title": "👾 Come Along With Me (BFAli) v2.0.0 - Ekranı Yırtan Glitch Kaosu! ⚡",
+        "body": "<strong>Come Along With Me (BFAli Remake)</strong>, klasik Pibby kaosunu <strong>Friday Night Funkin' V-Slice 0.8.6</strong> motoruna özel mekanikler ve baştan aşağı elden geçirilmiş görsel efektlerle taşıyor. \"Shader açınca bilgisayarım alev alıyor\" diyenleri unutmadık; tüm GLSL shader dosyalarını Intel HD Graphics gibi dahili ekran kartlarında bile yağ gibi akacak şekilde optimize ettik.\n\n<h4>🚀 Neler Var Bu Remake'in İçinde?</h4>\n• <strong>Özel Glitch Notaları (GlitchNote):</strong> Hem rakip hem de oyuncu tarafında tetiklenen; ekranı yatay Cyan/Magenta şeritlerle yırtan, okları sırayla 180 derece takla attıran ve özel glitch sesleriyle atmosferi bozan yeni nota mekaniği.\n• <strong>Derinlemesine Shader Optimizasyonu:</strong> <code>aberrationCam</code>, <code>distort</code> ve <code>Pibbified</code> shader'ları sıfıra bölme koruması ve boşta sıfır yük (early-exit) mantığıyla yeniden yazıldı; kasma ve siyah ekran hataları tarihe karıştı.\n• <strong>Final Karartma & Sahne Düzeltmeleri:</strong> Şarkının sonundaki karanlık geçişler (Beat 604+) hem Freeplay hem de Story Mode'da eksiksiz çalışacak şekilde düzeltildi.\n• <strong>Yenilenmiş Chart Düzeni:</strong> Ritme tam oturan yeni nota dizilimleri ve stratejik Glitch Note yerleşimleri.\n\n<h4>💻 Platform & Cihaz Desteği</h4>\n• <strong>PC (Windows / Linux / macOS):</strong> Tam destekli ve maksimum performans için önerilen platform.\n• <strong>Mobil (Android / iOS V-Slice):</strong> Teknik olarak çalışır ve mobil desteği vardır; ancak yoğun shader geçişleri ve ekran bozulma efektleri nedeniyle <strong>oynanış deneyimi açısından tavsiye edilmez</strong>.\n\n<h4>📦 Kurulum (İndir, At, Oyna)</h4>\n1. Güncel <strong>v2.0.0</strong> sürümünü MediaFire veya GitHub Releases sayfasından indir.\n2. İndirdiğin <code>Come(BFAli).zip</code> dosyasının içindeki klasörü FNF V-Slice 0.8.6 <code>mods/</code> dizininin içine çıkar.\n3. Oyunu aç, <strong>Mods</strong> menüsünden modu aktif et ve <strong>F5</strong> tuşuna basıp kaosun tadını çıkar! 🎤\n\n<h4>👏 Emeği Geçenler</h4>\n• <strong>BFAli:</strong> Remake, Özel Glitch Notaları, Shader Optimizasyonu & Chart Düzenlemeleri\n• <strong>danypr008:</strong> Orijinal V-Slice Portu & Sahne Scriptleri"
+      }
     }
   ]
 }
